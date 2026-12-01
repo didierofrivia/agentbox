@@ -216,7 +216,7 @@ ARG BUILD_TIMESTAMP=unknown
 RUN curl -fsSL https://claude.ai/install.sh | bash -s stable && \
     zsh -i -c 'which claude && claude --version'
 
-RUN curl -fsSL https://opencode.ai/install | bash && \
+RUN curl -fsSL https://opencode.ai/v2/install | bash && \
     zsh -i -c 'which opencode && opencode --version'
 
 # Entrypoint
